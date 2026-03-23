@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+celery
+redis
+nylas
+openai
+python-dotenv
+python-multipart
+pydantic
+pydantic-settings
+httpx
+python-jose[cryptography]
+bcrypt
